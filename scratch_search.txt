@@ -1,0 +1,2627 @@
+Array
+(
+    [absensi] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => tanggal
+                    [type] => date
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => siswa_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => status
+                    [type] => enum('Hadir','Sakit','Izin','Alpa')
+                    [null] => NO
+                    [key] => 
+                    [default] => Hadir
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => keterangan
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+        )
+
+    [ekskul] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => nama_ekskul
+                    [type] => varchar(100)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => pembina_id
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => format_penilaian
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => Angka (0-100)
+                    [extra] => 
+                )
+
+        )
+
+    [ekskul_absensi] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => ekskul_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => siswa_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => tanggal
+                    [type] => date
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => status
+                    [type] => enum('Hadir','Sakit','Izin','Alpa')
+                    [null] => NO
+                    [key] => 
+                    [default] => Hadir
+                    [extra] => 
+                )
+
+            [5] => Array
+                (
+                    [field] => keterangan
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+        )
+
+    [ekskul_nilai] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => ekskul_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => siswa_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => semester
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => 
+                    [default] => 1
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => tahun_ajaran
+                    [type] => varchar(20)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [5] => Array
+                (
+                    [field] => nilai
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [6] => Array
+                (
+                    [field] => catatan_pembina
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+        )
+
+    [ekskul_siswa] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => ekskul_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => siswa_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => tanggal_gabung
+                    [type] => date
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+        )
+
+    [guru] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => user_id
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => nama
+                    [type] => varchar(150)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => jenis_kelamin
+                    [type] => enum('Laki-laki','Perempuan')
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => nik
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [5] => Array
+                (
+                    [field] => tempat_lahir
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [6] => Array
+                (
+                    [field] => tanggal_lahir
+                    [type] => date
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [7] => Array
+                (
+                    [field] => nama_ibu_kandung
+                    [type] => varchar(150)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [8] => Array
+                (
+                    [field] => agama
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [9] => Array
+                (
+                    [field] => status_pegawai
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [10] => Array
+                (
+                    [field] => alamat
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [11] => Array
+                (
+                    [field] => email
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [12] => Array
+                (
+                    [field] => no_hp
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [13] => Array
+                (
+                    [field] => nip
+                    [type] => varchar(30)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [14] => Array
+                (
+                    [field] => nuptk
+                    [type] => varchar(30)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [15] => Array
+                (
+                    [field] => nrg
+                    [type] => varchar(30)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [16] => Array
+                (
+                    [field] => npwp
+                    [type] => varchar(30)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [17] => Array
+                (
+                    [field] => no_sk_pengangkatan
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [18] => Array
+                (
+                    [field] => tahun_masuk
+                    [type] => year(4)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [19] => Array
+                (
+                    [field] => pendidikan_terakhir
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [20] => Array
+                (
+                    [field] => nama_universitas
+                    [type] => varchar(150)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [21] => Array
+                (
+                    [field] => jenis_gtk
+                    [type] => enum('Guru','Tendik')
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [22] => Array
+                (
+                    [field] => jabatan
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [23] => Array
+                (
+                    [field] => photo
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [24] => Array
+                (
+                    [field] => status_perkawinan
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [25] => Array
+                (
+                    [field] => jumlah_anak
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => 
+                    [default] => 0
+                    [extra] => 
+                )
+
+            [26] => Array
+                (
+                    [field] => nama_pasangan
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [27] => Array
+                (
+                    [field] => no_hp_pasangan
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [28] => Array
+                (
+                    [field] => doc_sk_pertama
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [29] => Array
+                (
+                    [field] => doc_buku_rekening
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [30] => Array
+                (
+                    [field] => doc_npwp
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+        )
+
+    [instansi] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => nama_instansi
+                    [type] => varchar(100)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => npsn
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => nis_nss_nds
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => status_sekolah
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [5] => Array
+                (
+                    [field] => alamat
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [6] => Array
+                (
+                    [field] => provinsi
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [7] => Array
+                (
+                    [field] => kabupaten
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [8] => Array
+                (
+                    [field] => kecamatan
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [9] => Array
+                (
+                    [field] => desa
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [10] => Array
+                (
+                    [field] => kode_pos
+                    [type] => varchar(10)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [11] => Array
+                (
+                    [field] => sk_pendirian
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [12] => Array
+                (
+                    [field] => tanggal_sk_pendirian
+                    [type] => date
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [13] => Array
+                (
+                    [field] => sk_ijin_operasional
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [14] => Array
+                (
+                    [field] => no_telpon
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [15] => Array
+                (
+                    [field] => email
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [16] => Array
+                (
+                    [field] => website
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [17] => Array
+                (
+                    [field] => logo
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [18] => Array
+                (
+                    [field] => kop_surat
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [19] => Array
+                (
+                    [field] => kepala_sekolah
+                    [type] => varchar(150)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [20] => Array
+                (
+                    [field] => nip_kepala_sekolah
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [21] => Array
+                (
+                    [field] => naungan
+                    [type] => varchar(150)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [22] => Array
+                (
+                    [field] => nama_operator
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [23] => Array
+                (
+                    [field] => hp_operator
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+        )
+
+    [jadwal] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => hari
+                    [type] => enum('Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu')
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => tahun_ajaran
+                    [type] => varchar(20)
+                    [null] => NO
+                    [key] => 
+                    [default] => 2023/2024
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => semester
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => 
+                    [default] => 1
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => jam_mulai
+                    [type] => time
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [5] => Array
+                (
+                    [field] => jam_selesai
+                    [type] => time
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [6] => Array
+                (
+                    [field] => mapel_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [7] => Array
+                (
+                    [field] => kelas_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [8] => Array
+                (
+                    [field] => guru_id
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+        )
+
+    [jurusan] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => nama_jurusan
+                    [type] => varchar(100)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => keterangan
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+        )
+
+    [kelas] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => nama_kelas
+                    [type] => varchar(50)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => tingkat
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => jurusan_id
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => wali_kelas_id
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+        )
+
+    [keuangan] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => nama_barang
+                    [type] => varchar(255)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => jumlah_barang
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => 
+                    [default] => 1
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => nominal
+                    [type] => decimal(15,2)
+                    [null] => NO
+                    [key] => 
+                    [default] => 0.00
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => tempat_belanja
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [5] => Array
+                (
+                    [field] => orang_berkaitan
+                    [type] => varchar(255)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [6] => Array
+                (
+                    [field] => user_id
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [7] => Array
+                (
+                    [field] => tanggal
+                    [type] => date
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [8] => Array
+                (
+                    [field] => nota
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+        )
+
+    [mapel] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => kode_mapel
+                    [type] => varchar(20)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => nama_mapel
+                    [type] => varchar(100)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => kategori
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => guru_id
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [5] => Array
+                (
+                    [field] => persen_tugas
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => 
+                    [default] => 40
+                    [extra] => 
+                )
+
+            [6] => Array
+                (
+                    [field] => persen_uh
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => 
+                    [default] => 0
+                    [extra] => 
+                )
+
+            [7] => Array
+                (
+                    [field] => persen_uts
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => 
+                    [default] => 30
+                    [extra] => 
+                )
+
+            [8] => Array
+                (
+                    [field] => persen_uas
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => 
+                    [default] => 30
+                    [extra] => 
+                )
+
+        )
+
+    [mapel_kelas] => Array
+        (
+            [0] => Array
+                (
+                    [field] => mapel_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => 
+                )
+
+            [1] => Array
+                (
+                    [field] => kelas_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => 
+                )
+
+        )
+
+    [materi_pembelajaran] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => guru_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => mapel_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => kelas_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => pertemuan_ke
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [5] => Array
+                (
+                    [field] => judul
+                    [type] => varchar(255)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [6] => Array
+                (
+                    [field] => ringkasan
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [7] => Array
+                (
+                    [field] => file_materi
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [8] => Array
+                (
+                    [field] => tanggal
+                    [type] => date
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [9] => Array
+                (
+                    [field] => created_at
+                    [type] => timestamp
+                    [null] => NO
+                    [key] => 
+                    [default] => current_timestamp()
+                    [extra] => 
+                )
+
+        )
+
+    [nilai] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => siswa_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => mapel_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => kelas_id
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => semester
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => 
+                    [default] => 1
+                    [extra] => 
+                )
+
+            [5] => Array
+                (
+                    [field] => tahun_ajaran
+                    [type] => varchar(20)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [6] => Array
+                (
+                    [field] => tugas_1
+                    [type] => float
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [7] => Array
+                (
+                    [field] => tugas_2
+                    [type] => float
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [8] => Array
+                (
+                    [field] => tugas_3
+                    [type] => float
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [9] => Array
+                (
+                    [field] => tugas_4
+                    [type] => float
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [10] => Array
+                (
+                    [field] => tugas_5
+                    [type] => float
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [11] => Array
+                (
+                    [field] => uh_1
+                    [type] => double
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [12] => Array
+                (
+                    [field] => uh_2
+                    [type] => double
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [13] => Array
+                (
+                    [field] => uh_3
+                    [type] => double
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [14] => Array
+                (
+                    [field] => uh_4
+                    [type] => double
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [15] => Array
+                (
+                    [field] => uh_5
+                    [type] => double
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [16] => Array
+                (
+                    [field] => uts
+                    [type] => float
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [17] => Array
+                (
+                    [field] => uas
+                    [type] => float
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [18] => Array
+                (
+                    [field] => nilai_akhir
+                    [type] => float
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [19] => Array
+                (
+                    [field] => status_tuntas
+                    [type] => enum('Tuntas','Belum Tuntas')
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [20] => Array
+                (
+                    [field] => catatan_tercapai
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [21] => Array
+                (
+                    [field] => catatan_belum_tercapai
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+        )
+
+    [rpp] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => guru_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => nama_dokumen
+                    [type] => varchar(255)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => mapel_id
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => kelas_id
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [5] => Array
+                (
+                    [field] => file_rpp
+                    [type] => varchar(255)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [6] => Array
+                (
+                    [field] => tanggal_upload
+                    [type] => date
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [7] => Array
+                (
+                    [field] => keterangan
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [8] => Array
+                (
+                    [field] => created_at
+                    [type] => timestamp
+                    [null] => NO
+                    [key] => 
+                    [default] => current_timestamp()
+                    [extra] => 
+                )
+
+        )
+
+    [sarpras] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => nama_barang
+                    [type] => varchar(150)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => kode_barang
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => kategori
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => jumlah
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => 
+                    [default] => 0
+                    [extra] => 
+                )
+
+            [5] => Array
+                (
+                    [field] => kondisi
+                    [type] => enum('Baik','Rusak Ringan','Rusak Berat')
+                    [null] => NO
+                    [key] => 
+                    [default] => Baik
+                    [extra] => 
+                )
+
+            [6] => Array
+                (
+                    [field] => lokasi
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [7] => Array
+                (
+                    [field] => tanggal_perolehan
+                    [type] => date
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [8] => Array
+                (
+                    [field] => baik
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => 
+                    [default] => 0
+                    [extra] => 
+                )
+
+            [9] => Array
+                (
+                    [field] => rusak_ringan
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => 
+                    [default] => 0
+                    [extra] => 
+                )
+
+            [10] => Array
+                (
+                    [field] => rusak_berat
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => 
+                    [default] => 0
+                    [extra] => 
+                )
+
+        )
+
+    [siswa] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => user_id
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => nama
+                    [type] => varchar(150)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => nisn
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => UNI
+                    [default] => 
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => tahun_masuk
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [5] => Array
+                (
+                    [field] => tanggal_diterima
+                    [type] => date
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [6] => Array
+                (
+                    [field] => nis
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [7] => Array
+                (
+                    [field] => kelas_id
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [8] => Array
+                (
+                    [field] => nik
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [9] => Array
+                (
+                    [field] => jenis_kelamin
+                    [type] => enum('Laki-laki','Perempuan')
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [10] => Array
+                (
+                    [field] => tempat_lahir
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [11] => Array
+                (
+                    [field] => tanggal_lahir
+                    [type] => date
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [12] => Array
+                (
+                    [field] => asal_sekolah
+                    [type] => varchar(150)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [13] => Array
+                (
+                    [field] => agama
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [14] => Array
+                (
+                    [field] => jml_saudara_kandung
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [15] => Array
+                (
+                    [field] => jml_saudara_tiri
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [16] => Array
+                (
+                    [field] => anak_ke
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => 
+                    [default] => 1
+                    [extra] => 
+                )
+
+            [17] => Array
+                (
+                    [field] => alamat
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [18] => Array
+                (
+                    [field] => alamat_domisili
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [19] => Array
+                (
+                    [field] => no_hp
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [20] => Array
+                (
+                    [field] => email
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [21] => Array
+                (
+                    [field] => nama_ibu
+                    [type] => varchar(150)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [22] => Array
+                (
+                    [field] => tmp_tgl_lahir_ibu
+                    [type] => varchar(150)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [23] => Array
+                (
+                    [field] => ket_ibu
+                    [type] => enum('Masih Hidup','Sudah Meninggal')
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [24] => Array
+                (
+                    [field] => pekerjaan_ibu
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [25] => Array
+                (
+                    [field] => pendidikan_ibu
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [26] => Array
+                (
+                    [field] => penghasilan_ibu
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [27] => Array
+                (
+                    [field] => alamat_ibu
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [28] => Array
+                (
+                    [field] => no_hp_ibu
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [29] => Array
+                (
+                    [field] => email_ibu
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [30] => Array
+                (
+                    [field] => nama_ayah
+                    [type] => varchar(150)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [31] => Array
+                (
+                    [field] => tmp_tgl_lahir_ayah
+                    [type] => varchar(150)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [32] => Array
+                (
+                    [field] => ket_ayah
+                    [type] => enum('Masih Hidup','Sudah Meninggal')
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [33] => Array
+                (
+                    [field] => pekerjaan_ayah
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [34] => Array
+                (
+                    [field] => pendidikan_ayah
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [35] => Array
+                (
+                    [field] => penghasilan_ayah
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [36] => Array
+                (
+                    [field] => alamat_ayah
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [37] => Array
+                (
+                    [field] => no_hp_ayah
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [38] => Array
+                (
+                    [field] => email_ayah
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [39] => Array
+                (
+                    [field] => nama_wali
+                    [type] => varchar(150)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [40] => Array
+                (
+                    [field] => tmp_tgl_lahir_wali
+                    [type] => varchar(150)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [41] => Array
+                (
+                    [field] => pekerjaan_wali
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [42] => Array
+                (
+                    [field] => pendidikan_wali
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [43] => Array
+                (
+                    [field] => penghasilan_wali
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [44] => Array
+                (
+                    [field] => alamat_wali
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [45] => Array
+                (
+                    [field] => no_hp_wali
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [46] => Array
+                (
+                    [field] => email_wali
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [47] => Array
+                (
+                    [field] => tinggi_badan
+                    [type] => float
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [48] => Array
+                (
+                    [field] => berat_badan
+                    [type] => float
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [49] => Array
+                (
+                    [field] => lingkar_kepala
+                    [type] => float
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [50] => Array
+                (
+                    [field] => doc_ijazah
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [51] => Array
+                (
+                    [field] => doc_skl
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [52] => Array
+                (
+                    [field] => doc_transkrip
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [53] => Array
+                (
+                    [field] => doc_biodata
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [54] => Array
+                (
+                    [field] => doc_bantuan
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [55] => Array
+                (
+                    [field] => photo
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [56] => Array
+                (
+                    [field] => status_lulus
+                    [type] => enum('Belum Lulus','Lulus','Tidak Lulus','Lulus Tertunda','Keluar','Mutasi')
+                    [null] => NO
+                    [key] => 
+                    [default] => Belum Lulus
+                    [extra] => 
+                )
+
+            [57] => Array
+                (
+                    [field] => tahun_lulus
+                    [type] => varchar(20)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [58] => Array
+                (
+                    [field] => doc_kk
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [59] => Array
+                (
+                    [field] => doc_akte
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [60] => Array
+                (
+                    [field] => doc_ktp_ayah
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [61] => Array
+                (
+                    [field] => doc_ktp_ibu
+                    [type] => varchar(255)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [62] => Array
+                (
+                    [field] => no_kartu_bantuan
+                    [type] => varchar(50)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [63] => Array
+                (
+                    [field] => is_beasiswa
+                    [type] => enum('Tidak','Ya')
+                    [null] => NO
+                    [key] => 
+                    [default] => Tidak
+                    [extra] => 
+                )
+
+            [64] => Array
+                (
+                    [field] => jenis_beasiswa
+                    [type] => varchar(100)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+        )
+
+    [tahun_pelajaran] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => tahun_ajaran
+                    [type] => varchar(20)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => semester
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => status
+                    [type] => enum('Aktif','Nonaktif')
+                    [null] => YES
+                    [key] => 
+                    [default] => Nonaktif
+                    [extra] => 
+                )
+
+        )
+
+    [tugas_submit] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => materi_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => siswa_id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => MUL
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => file_tugas
+                    [type] => varchar(255)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => catatan_siswa
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [5] => Array
+                (
+                    [field] => nilai
+                    [type] => int(11)
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [6] => Array
+                (
+                    [field] => catatan_guru
+                    [type] => text
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [7] => Array
+                (
+                    [field] => tanggal_submit
+                    [type] => timestamp
+                    [null] => NO
+                    [key] => 
+                    [default] => current_timestamp()
+                    [extra] => 
+                )
+
+            [8] => Array
+                (
+                    [field] => tanggal_dinilai
+                    [type] => timestamp
+                    [null] => YES
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+        )
+
+    [users] => Array
+        (
+            [0] => Array
+                (
+                    [field] => id
+                    [type] => int(11)
+                    [null] => NO
+                    [key] => PRI
+                    [default] => 
+                    [extra] => auto_increment
+                )
+
+            [1] => Array
+                (
+                    [field] => username
+                    [type] => varchar(50)
+                    [null] => NO
+                    [key] => UNI
+                    [default] => 
+                    [extra] => 
+                )
+
+            [2] => Array
+                (
+                    [field] => password
+                    [type] => varchar(255)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [3] => Array
+                (
+                    [field] => role
+                    [type] => enum('admin','kepsek','kurikulum','guru','siswa','orang_tua','tendik','waka')
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [4] => Array
+                (
+                    [field] => nama_lengkap
+                    [type] => varchar(100)
+                    [null] => NO
+                    [key] => 
+                    [default] => 
+                    [extra] => 
+                )
+
+            [5] => Array
+                (
+                    [field] => created_at
+                    [type] => timestamp
+                    [null] => NO
+                    [key] => 
+                    [default] => current_timestamp()
+                    [extra] => 
+                )
+
+        )
+
+)
